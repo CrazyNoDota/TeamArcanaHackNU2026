@@ -1,0 +1,7 @@
+Churn Type,Risk Band,# Users,Channel,Action,Timing,KPI
+vol_churn,critical,789,In-app + Email + SMS,Immediate 30% loyalty discount + personal success manager outreach,Within 24 hours,Conversion to discount acceptance
+vol_churn,high,1343,In-app + Email,Feature discovery nudge + 15% discount + usage tips based on their role,Within 48 hours,7-day re-engagement rate
+vol_churn,medium,0,In-app notification,Weekly digest of new features + success story relevant to user persona,Next scheduled touchpoint,Click-through rate on digest
+invol_churn,critical,1009,Email + SMS,Payment retry with exponential backoff + offer alternative payment method,"Retry at T+6h, T+24h, T+72h",Payment recovery rate
+invol_churn,high,1086,Email,Proactive payment method update prompt before renewal date,3 days before renewal,Pre-renewal card update rate
+invol_churn,medium,0,In-app banner,Soft reminder to verify payment method + one-click update flow,7 days before renewal,Banner click-through rate

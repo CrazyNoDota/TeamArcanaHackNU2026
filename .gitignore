@@ -1,0 +1,32 @@
+# Data files — too large for git
+Train Data/
+Test Data/
+train_users_generations.csv
+train_users_generations.csv.zip
+Train Data-20260404T082742Z-3-001.zip
+Test Data-20260404T083815Z-3-001.zip
+__MACOSX/
+theory.pdf
+
+# Model binaries — large
+output/models/
+output/models_v2/
+output/models_v3/
+output/train_features.parquet
+output/test_features.parquet
+output/label_encoders.pkl
+
+# Don't commit presentation / cheatsheet
+*.pdf
+presentation/
+cheatsheet*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Misc
+.claude/
+*.zip
